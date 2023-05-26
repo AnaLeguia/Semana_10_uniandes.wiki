@@ -1,2 +1,0 @@
-Imagen diagrama de clases
-
